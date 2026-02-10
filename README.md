@@ -1,1 +1,2 @@
 # Activity2Lab
+Hi! I'm Bea Baldovino is a third-year Bachelor of Science in Computer Science student at the University of Santo Tomas–Legazpi. I'm interested in software development, emerging technologies, and collaborative coding using GitHub.
